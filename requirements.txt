@@ -1,0 +1,6 @@
+flask
+flask_cors
+gradio_client
+requests
+gunicorn
+Pillow
